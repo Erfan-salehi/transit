@@ -1,0 +1,176 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  direction: ltr;
+}
+header {
+  height: 65vh;
+  background-size: cover;
+  background-image: url(banner.jpg);
+  background-repeat: no-repeat;
+}
+.menue {
+  display: flex;
+  justify-content: space-between;
+  padding: 25px;
+}
+.menue .left {
+  color: white;
+  font-size: 25px;
+}
+.menue .right ul {
+  display: flex;
+  flex-direction: row;
+  list-style-type: none;
+  gap: 15px;
+}
+.menue .right ul li a {
+  text-decoration: none;
+  font-size: 20px;
+  color: oklch(93.503% 0.00975 16.732 / 0.739);
+}
+#yek {
+  background-color: white;
+  color: black;
+  padding: 6px;
+  border-radius: 25px;
+}
+.title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 50px;
+  gap: 20px;
+}
+h1 {
+  color: white;
+  font-size: 50px;
+}
+.title p {
+  color: white;
+}
+.title button {
+  all: unset;
+  background-color: aqua;
+  color: white;
+  padding: 15px;
+  border-radius: 20px;
+}
+@media (min-width: 768px) {
+  .title {
+    margin: 100px;
+  }
+}
+.container {
+  height: 170vh;
+  background-color: rgb(245, 245, 245);
+}
+.titr {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.container .titr h2 {
+  color: rgb(72, 72, 72);
+  font-size: 35px;
+  margin: 10px;
+}
+.container .titr p {
+  color: rgb(191, 191, 191);
+  font-size: 17px;
+  font-weight: bold;
+}
+@media (min-width: 768px) {
+  .container {
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+  .container .titr h2 {
+    font-size: 60px;
+  }
+}
+
+.box-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  width: 80%;
+  padding: 20px;
+  height: 60%;
+  margin: 40px;
+  border: solid 1px gra;
+}
+.icon {
+  border-radius: 50%;
+  font-size: 46px;
+  color: #fff;
+  margin: 20px;
+  text-align: center;
+  margin-right: 30px;
+}
+.blue {
+  color: rgb(60, 173, 212);
+}
+.green {
+  color: rgb(173, 212, 59);
+}
+.red {
+  color: rgb(212, 59, 96);
+}
+.card h2 {
+  text-align: center;
+}
+.card p {
+  text-align: center;
+  font-size: 10px;
+  padding: 40px;
+}
+@media (min-width: 771px) {
+  .container {
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+  .icon {
+    font-size: 80px;
+  }
+  .box-card {
+    flex-direction: row;
+    height: 80%;
+    width: 70%;
+  }
+  .card {
+    padding: 0;
+    width: 35vw;
+    height: 40vh;
+  }
+}
+@media (min-width: 1190px) {
+  .card p {
+    font-size: 15px;
+  }
+}
+@media (min-width: 1569px) {
+  .card p {
+    font-size: 23px;
+  }
+}
